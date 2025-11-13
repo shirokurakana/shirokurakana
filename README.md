@@ -4,7 +4,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=shirokurakana" alt="shirokurakana" /></a> </p>
 
-- 🔭 I'm currently working on: **THBWiki**
+- 🔭 I'm currently working on: **[THBWiki](https://github.com/thwiki)**
 
 - 📫 How to reach me: **admin@thdog.moe**
 
